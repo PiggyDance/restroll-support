@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Min Volume foreground service demonstration</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; line-height: 1.6; }
+    main { max-width: 44rem; margin: auto; padding: 2rem 1.25rem 3rem; }
+    h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.15; }
+    video { display: block; width: 100%; max-width: 26rem; max-height: 80vh; background: black; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Min Volume foreground service demonstration</h1>
+    <p>Android 2.0.0, version code 3. A separate test player provides the audio. Turn on video sound to hear the change in volume.</p>
+    <video controls playsinline preload="metadata" aria-label="Min Volume foreground service demonstration">
+      <source src="media-playback-foreground-service-en-US.mp4" type="video/mp4">
+    </video>
+    <p><a href="media-playback-foreground-service-en-US.mp4">Open the MP4 directly</a></p>
+    <p>The video shows how a listener starts attenuation, uses the sleep timer and sees the ongoing notification while another app plays audio. After the elapsed-time caption, the audio fades and Android delivers the timer’s pause request to the player.</p>
+  </main>
+</body>
+</html>
